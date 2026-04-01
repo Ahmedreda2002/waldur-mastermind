@@ -29,3 +29,5 @@ pytest.ini
 __pycache__/
 
 .vscode/
+
+.codex/
