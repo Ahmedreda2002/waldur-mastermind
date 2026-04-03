@@ -2,7 +2,8 @@ FROM mcr.microsoft.com/devcontainers/python:1-3.12-bullseye
 
 ENV PYTHONUNBUFFERED=1
 
-RUN apt-get update && \
+RUN rm -f /etc/apt/sources.list.d/yarn.list /etc/apt/sources.list.d/yarn.list.save && \
+    apt-get update && \
     apt-get install -y \
         git \
         libldap2-dev \
